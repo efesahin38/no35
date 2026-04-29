@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>No. 35 Original Izmir Streetfood</title>
+    <meta name="description" content="Authentic Izmir street food in a modern setting. Kumru, Kokoreç, Köfte and more in Hamburg." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <!-- SVG Icons -->
+    <style>
+      .icon { width: 24px; height: 24px; fill: currentColor; margin-right: 10px; vertical-align: middle; }
+    </style>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="logo">
+        <img src="/logo.png" alt="Logo Head" class="brand-logo-img" onerror="this.style.display='none';" />
+        <span class="logo-no">No.</span><span class="logo-35">35</span>
+      </div>
+      
+      <div class="menu-toggle" id="mobile-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#home">Startseite</a></li>
+        <li><a href="#bestseller">Bestseller</a></li>
+        <li><a href="#menu">Speisekarte</a></li>
+        <li><a href="#contact">Kontakt</a></li>
+      </ul>
+      <a href="tel:017681487843" class="btn-outline call-btn">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        Anrufen
+      </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content fade-in">
+        <div class="logo-large">
+          <span class="logo-no">No.</span><span class="logo-35">35</span>
+        </div>
+        <h1 class="main-title">ORIGINAL İZMİR<br/>STREETFOOD</h1>
+        <p class="hero-desc">Authentisches Streetfood aus Izmir, frisch in Hamburg serviert.</p>
+        
+        <div class="hero-buttons mt-5">
+          <a href="#bestseller" class="btn-primary large">Unsere Bestseller</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Bestseller Section -->
+    <section id="bestseller" class="menu section">
+      <div class="container">
+        <div class="text-center fade-in">
+          <h2 class="section-title">Unsere Bestseller</h2>
+          <p class="section-desc">Frisch zubereitet mit hochwertigen Zutaten.</p>
+        </div>
+        
+        <div class="menu-grid fade-in">
+          <!-- Card 1 -->
+          <div class="menu-card tilt-card">
+            <div class="card-img-wrapper">
+              <img src="/kumru.png" alt="Kumru" />
+              <div class="price-tag">8,90€</div>
+            </div>
+            <div class="card-content">
+              <h3>Kumru "Izmir"</h3>
+              <p>Geflügel Salami, Yaprak Sosis, Sucuk, Gouda, Gewürzgurke, Tomate mit Saucen</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="menu-card tilt-card">
+            <div class="card-img-wrapper">
+              <img src="/kofte.png" alt="Köfte Ekmek" />
+              <div class="price-tag">8,00€</div>
+            </div>
+            <div class="card-content">
+              <h3>No.35 Köfte Ekmek</h3>
+              <p>100% Beef Köfte im Sandwich mit Salat, Tomaten und roten Zwiebeln.</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="menu-card tilt-card">
+            <div class="card-img-wrapper">
+              <img src="/kokorec.png" alt="Kokoreç Izmir" onerror="this.style.display='none';" />
+              <div class="price-tag">9,50€</div>
+            </div>
+            <div class="card-content">
+              <h3>Kokoreç Izmir</h3>
+              <p>Knusprig gegrillte Lamm-Spezialität nach Izmir Art im Brot.</p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="menu-card tilt-card">
+            <div class="card-img-wrapper">
+              <img src="/patso.png" alt="Patso" onerror="this.style.display='none';" />
+              <div class="price-tag">5,00€</div>
+            </div>
+            <div class="card-content">
+              <h3>Patso</h3>
+              <p>Gourmet Premium 9x9 Pommes, Cheddar, Spezialsoße, Jalapeños, Gewürzgurken.</p>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="menu-card tilt-card">
+            <div class="card-img-wrapper">
+              <img src="/izmirbox.png" alt="Izmir Box" onerror="this.style.display='none';" />
+              <div class="price-tag">7,90€</div>
+            </div>
+            <div class="card-content">
+              <h3>Izmir Box</h3>
+              <p>Pommes, feine Salamistreifen, Gewürzgurken, Mais, Spezialsoße.</p>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="menu-card tilt-card">
+            <div class="card-img-wrapper">
+              <img src="/midye.png" alt="Midye Dolma" onerror="this.style.display='none';" />
+              <div class="price-tag">9,50€</div>
+            </div>
+            <div class="card-content">
+              <h3>Midye Dolma</h3>
+              <p>Mit Reis gefüllte Miesmuscheln (10-12 Stk.) serviert mit frischer Zitrone.</p>
+            </div>
+          </div>
+
+          <!-- Card 7 -->
+          <div class="menu-card tilt-card">
+            <div class="card-img-wrapper">
+              <img src="/bomba.png" alt="Izmir Bomba" />
+              <div class="price-tag">2,00€</div>
+            </div>
+            <div class="card-content">
+              <h3>Izmir Bomba</h3>
+              <p>Knusprige Teighülle mit warmer Schokocremefüllung.</p>
+            </div>
+          </div>
+
+          <!-- Card 8 -->
+          <div class="menu-card tilt-card">
+            <div class="card-img-wrapper">
+              <img src="/sambali.png" alt="Şambali" onerror="this.style.display='none';" />
+              <div class="price-tag">3,00€</div>
+            </div>
+            <div class="card-content">
+              <h3>Şambali</h3>
+              <p>Traditioneller Grießkuchen mit Mandeln/Erdnüssen und süßem Sirup.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+        
+    <!-- Full Menu Section -->
+    <section id="menu" class="menu section" style="padding-top: 0;">
+      <div class="container">
+        <div class="text-center fade-in mt-5">
+          <h2 class="section-title">Komplette Speisekarte</h2>
+        </div>
+
+        <div class="menu-masonry">
+          
+          <!-- KUMRU -->
+          <div class="menu-category fade-in">
+            <h4>KUMRU</h4>
+            <ul>
+              <li>
+                <div class="menu-item-header"><span>Kumru Sandwich "Izmir"</span> <span class="dots"></span> <span>6,90€</span></div>
+                <div class="menu-item-desc">Geflügel Salami, Yaprak Sosis, Sucuk, Gouda, Gewürzgurke, Tomate mit Saucen</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Kumru Sandwich "Atom"</span> <span class="dots"></span> <span>7,90€</span></div>
+                <div class="menu-item-desc">Geflügel Salami, Yaprak Sosis, Sucuk, Gouda, Gewürzgurke, Ei, Tomate mit Saucen</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Kumru Burger "Izmir"</span> <span class="dots"></span> <span>6,90€</span></div>
+                <div class="menu-item-desc">Geflügel Salami, Yaprak Sosis, Sucuk, Gouda, Gewürzgurke, Tomate mit Saucen</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Kumru Burger "Atom"</span> <span class="dots"></span> <span>7,90€</span></div>
+                <div class="menu-item-desc">Geflügel Salami, Yaprak Sosis, Sucuk, Gouda, Gewürzgurke, Ei, Tomate mit Saucen</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Kumru Box</span> <span class="dots"></span> <span>7,90€</span></div>
+                <div class="menu-item-desc">Fries Box mit Geflügel Salami, Yaprak Sosis, Sucuk, Gouda, Gewürzgurke, Tomate mit Saucen</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- KOKOREÇ -->
+          <div class="menu-category fade-in">
+            <h4>KOKOREÇ</h4>
+            <ul>
+              <li>
+                <div class="menu-item-header"><span>Kokoreç Izmir</span> <span class="dots"></span> <span>9,50€</span></div>
+                <div class="menu-item-desc">Knusprig gegrillte Lamm-Spezialität nach Izmir Art</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Kokoreç Istanbul</span> <span class="dots"></span> <span>9,50€</span></div>
+                <div class="menu-item-desc">Knusprig gegrillte Lamm-Spezialität nach Istanbul Art mit Tomate/Paprika</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Kokoreç Teller</span> <span class="dots"></span> <span>16,00€</span></div>
+                <div class="menu-item-desc">Knusprig gegrillte Lamm-Spezialität mit Reis</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- MİDYE DOLMA -->
+          <div class="menu-category fade-in">
+            <h4>MİDYE DOLMA</h4>
+            <ul>
+              <li>
+                <div class="menu-item-header"><span>Midye Dolma</span> <span class="dots"></span> <span>9,50€</span></div>
+                <div class="menu-item-desc">Mit Reis gefüllte Miesmuscheln 10-12 Stk.</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- SÖĞÜŞ -->
+          <div class="menu-category fade-in">
+            <h4>SÖĞÜŞ</h4>
+            <ul>
+              <li>
+                <div class="menu-item-header"><span>Söğüş Dürüm</span> <span class="dots"></span> <span>8,00€</span></div>
+                <div class="menu-item-desc">Fein geschnittenes Lammkopffleisch, kalt serviert mit Zwiebeln, Petersilie und Zitrone im Dürüm</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Söğüş Teller</span> <span class="dots"></span> <span>14,50€</span></div>
+                <div class="menu-item-desc">Fein geschnittenes Lammkopffleisch, kalt serviert mit Zwiebeln, Petersilie und Zitrone im Teller</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- TOAST -->
+          <div class="menu-category fade-in">
+            <h4>TOAST</h4>
+            <ul>
+              <li>
+                <div class="menu-item-header"><span>Ayvalık Toast</span> <span class="dots"></span> <span>6,50€</span></div>
+                <div class="menu-item-desc">Geflügel Salami, Yaprak Sosis, Sucuk, Gouda, Gewürzgurke, Tomate mit Saucen</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Ayvalık Toast Veggi</span> <span class="dots"></span> <span>5,50€</span></div>
+                <div class="menu-item-desc">Toast mit Gouda, Gewürzgurke, Tomate mit Saucen</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- PATSO -->
+          <div class="menu-category fade-in">
+            <h4>PATSO</h4>
+            <ul>
+              <li>
+                <div class="menu-item-header"><span>Izmir Patso</span> <span class="dots"></span> <span>5,00€</span></div>
+                <div class="menu-item-desc">Im Sandwich: Pommes, Gewürzgurke & Sauce und Cheddar & Gouda</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Izmir Patso Sosis</span> <span class="dots"></span> <span>6,50€</span></div>
+                <div class="menu-item-desc">Im Sandwich: Pommes, Yaprak Sosis, Gewürzgurke & Sauce</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- KÖFTE -->
+          <div class="menu-category fade-in">
+            <h4>KÖFTE</h4>
+            <ul>
+              <li>
+                <div class="menu-item-header"><span>Köfte Ekmek/Dürüm</span> <span class="dots"></span> <span>8,00€</span></div>
+                <div class="menu-item-desc">No.35 Köfte im Sandwich oder im Dürüm mit Salat</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Cheese Köfte</span> <span class="dots"></span> <span>9,50€</span></div>
+                <div class="menu-item-desc">No.35 Köfte im Sandwich mit Cheddar und Salat</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Köfte Teller</span> <span class="dots"></span> <span>14,50€</span></div>
+                <div class="menu-item-desc">No.35 Köfte-Teller Reis und Salat</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- GRILL -->
+          <div class="menu-category fade-in">
+            <h4>GRILL</h4>
+            <ul>
+              <li>
+                <div class="menu-item-header"><span>Tavuk Pirzola Teller</span> <span class="dots"></span> <span>14,50€</span></div>
+                <div class="menu-item-desc">Hähnchenkotelett mit Reis und Salat</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Tavuk Pirzola Sandwich/Dürüm</span> <span class="dots"></span> <span>8,00€</span></div>
+                <div class="menu-item-desc">Hähnchenkotelett im Sandwich oder im Dürüm mit Salat</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Ciğer Teller</span> <span class="dots"></span> <span>14,50€</span></div>
+                <div class="menu-item-desc">Lammleber Teller mit Reis und Salat</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Ciğer Sandwich/Dürüm</span> <span class="dots"></span> <span>8,00€</span></div>
+                <div class="menu-item-desc">Lammleber im Sandwich oder im Dürüm mit Salat</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>No.35 Mix Teller</span> <span class="dots"></span> <span>24,90€</span></div>
+                <div class="menu-item-desc">Kokoreç, Hähnchenkotelett, Lammleber, Köfte mit Reis und Salat dazu Midye Dolma</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- VEGGIE -->
+          <div class="menu-category fade-in">
+            <h4>VEGGIE</h4>
+            <ul>
+              <li>
+                <div class="menu-item-header"><span>Çiğköfte Prt.</span> <span class="dots"></span> <span>10,00€</span></div>
+                <div class="menu-item-desc">Vegane Bulgurbällchen Portion mit Eisberg und Zitrone</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Çiğköfte Dürüm</span> <span class="dots"></span> <span>5,00€</span></div>
+                <div class="menu-item-desc">Vegane Bulgurbällchen im Dürüm</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Falafel Sandwich/Dürüm</span> <span class="dots"></span> <span>5,90€</span></div>
+                <div class="menu-item-desc">Falafel im Sandwich oder Dürüm mit Salat</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Falafel Teller</span> <span class="dots"></span> <span>11,50€</span></div>
+                <div class="menu-item-desc">Falafel Teller mit Reis und Salat</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Halloumi Sandwich / Dürüm</span> <span class="dots"></span> <span>6,90€</span></div>
+                <div class="menu-item-desc">Halloumi im Sandwich oder im Dürüm mit Salat</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Halloumi Teller</span> <span class="dots"></span> <span>11,50€</span></div>
+                <div class="menu-item-desc">Halloumi Teller mit Reis und Salat</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Veggi Mix Teller</span> <span class="dots"></span> <span>12,50€</span></div>
+                <div class="menu-item-desc">Halloumi/Falafel Mix Teller mit Reis und Salat</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- SIDES -->
+          <div class="menu-category fade-in">
+            <h4>SIDES</h4>
+            <ul>
+              <li>
+                <div class="menu-item-header"><span>Fries</span> <span class="dots"></span> <span>4,50€</span></div>
+                <div class="menu-item-desc">Inkl. Mayo o. Ketchup</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Loaded Fries</span> <span class="dots"></span> <span>6,50€</span></div>
+                <div class="menu-item-desc">Fries mit Yaprak Sosis & Sauce</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- MENÜ UPGRADE -->
+          <div class="menu-category fade-in">
+            <h4>MENÜ UPGRADE</h4>
+            <ul>
+              <li>
+                <div class="menu-item-header"><span>Upgrade</span> <span class="dots"></span> <span>5,00€</span></div>
+                <div class="menu-item-desc">zusätzl. Fries & Softdrink</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- KIDS MENÜ -->
+          <div class="menu-category fade-in">
+            <h4>KIDS MENÜ</h4>
+            <ul>
+              <li>
+                <div class="menu-item-header"><span>Kids Menü / Kiddy Box</span> <span class="dots"></span> <span>7,50€</span></div>
+                <div class="menu-item-desc">Köfte mit Pommes und kleine Softdrink</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- SWEETS -->
+          <div class="menu-category fade-in">
+            <h4>SWEETS</h4>
+            <ul>
+              <li>
+                <div class="menu-item-header"><span>Şambali</span> <span class="dots"></span> <span>3,00€</span></div>
+                <div class="menu-item-desc">Grießkuchen mit Mandeln</div>
+              </li>
+              <li>
+                <div class="menu-item-header"><span>Bomba</span> <span class="dots"></span> <span>2,00€</span></div>
+                <div class="menu-item-desc">Knusprige Teighülle mit Schokocremefüllung</div>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Location -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="contact-card border-panel fade-in">
+          <div class="contact-info">
+            <h2>Besuchen Sie uns</h2>
+            <p>Erleben Sie den authentischen Geschmack von Izmir direkt hier in Hamburg.</p>
+            
+            <div class="info-block">
+              <strong>📍 Standort</strong>
+              <p>Hardorffsweg 15<br/>22305 Hamburg</p>
+            </div>
+            
+            <div class="info-block">
+              <strong>🕒 Öffnungszeiten</strong>
+              <table class="hours-table">
+                <tr><td>Montag</td><td>12:00 – 22:00</td></tr>
+                <tr><td>Dienstag</td><td>12:00 – 22:00</td></tr>
+                <tr><td>Mittwoch</td><td>12:00 – 22:00</td></tr>
+                <tr><td>Donnerstag</td><td>12:00 – 22:00</td></tr>
+                <tr><td>Freitag</td><td>12:00 – 00:00</td></tr>
+                <tr><td>Samstag</td><td>12:00 – 00:00</td></tr>
+                <tr><td>Sonntag</td><td>11:00 – 22:00</td></tr>
+              </table>
+            </div>
+
+            <div class="info-block contact-links mt-2">
+              <a href="tel:017681487843" class="social-link">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                0176 81487843
+              </a>
+              <a href="https://www.instagram.com/no35.hamburg" target="_blank" class="social-link">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                @no35.hamburg
+              </a>
+            </div>
+          </div>
+          
+          <div class="contact-map">
+            <!-- Embedded Google Map -->
+            <iframe 
+              src="https://maps.google.com/maps?q=Hardorffsweg%2015,%2022305%20Hamburg&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+              width="100%" 
+              height="100%" 
+              style="border:0; min-height: 400px; border-radius: 12px;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-content">
+        <div class="logo">
+          <span class="logo-no">No.</span><span class="logo-35">35</span>
+        </div>
+        <p>&copy; 2026 No. 35 Original Izmir Streetfood. Alle Rechte vorbehalten.</p>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
